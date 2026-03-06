@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f9f4;
+}
+
+header {
+    
+    background: green;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+}
+
+nav {
+    background: #333;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: lightgreen;
+}
+
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+img {
+    width: 80%;
+    max-width: 600px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 80%;
+}
+
+table, th, td {
+    border: 1px solid gray;
+}
+
+th {
+    background: green;
+    color: white;
+}
+
+th, td {
+    padding: 10px;
+}
+
+video, audio {
+    width: 80%;
+    max-width: 600px;
+    margin: 20px 0;
+}
+
+form {
+    width: 80%;
+    max-width: 500px;
+    margin: auto;
+    text-align: left;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkgreen;
+}
+
+iframe {
+    width: 80%;
+    max-width: 600px;
+    height: 300px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
